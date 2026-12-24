@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f1e8">
+<title>Muhammad Ardiansya Pratama | Portfolio</title>
+<style>
+:root{--paper:#f5f1e8;--ink:#202b24;--green:#315b45;--green2:#dce7d9;--rust:#bd6547;--gold:#d5ad62;--muted:#69736a;--line:#d9d8cc;--white:#fffdf8}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.7 Georgia,"Times New Roman",serif}
+a{color:inherit;text-decoration:none}.wrap{width:min(1080px,calc(100% - 42px));margin:auto}
+.topline{height:8px;background:var(--green)}
+header{padding:22px 0;border-bottom:1px solid var(--line)}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:20px}
+.logo{font:800 13px/1.2 Arial,sans-serif;letter-spacing:2px;color:var(--green)}
+nav{display:flex;gap:24px;font:12px Arial,sans-serif;color:var(--muted)}
+nav a:hover{color:var(--rust)}
+.hero{padding:76px 0 70px;display:grid;grid-template-columns:1.4fr .6fr;gap:55px;align-items:center}
+.eyebrow{font:700 11px Arial,sans-serif;letter-spacing:2.5px;text-transform:uppercase;color:var(--rust)}
+h1{font-size:clamp(43px,7vw,78px);line-height:.99;letter-spacing:-2.8px;font-weight:500;margin:19px 0 22px}
+h1 em{color:var(--green);font-style:normal}
+.lead{font-size:18px;color:#58635a;max-width:640px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-block;padding:11px 17px;border:1px solid var(--green);font:700 12px Arial,sans-serif;letter-spacing:.4px}
+.btn.main{background:var(--green);color:white}.btn:hover{background:var(--rust);border-color:var(--rust);color:white}
+.profile{background:var(--green);color:#fffdf8;padding:27px;border-radius:3px 55px 3px 3px;position:relative}
+.profile:after{content:"";position:absolute;width:62px;height:62px;border:1px solid var(--gold);right:14px;top:14px;border-radius:50%}
+.monogram{font:700 35px Arial,sans-serif;color:var(--gold);letter-spacing:-2px}
+.profile .cap{font:10px Arial,sans-serif;text-transform:uppercase;letter-spacing:2px;color:#c8d7c8;margin-top:25px}
+.profile h2{font-size:20px;line-height:1.25;margin:7px 0 5px}
+.profile p{font:13px/1.6 Arial,sans-serif;color:#d5e0d5;margin:0}
+.profile hr{border:0;border-top:1px solid #ffffff40;margin:18px 0}
+.profile .detail{font:12px Arial,sans-serif;color:#d5e0d5;margin:8px 0}
+.section{padding:48px 0}
+.heading{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:22px}
+.number{font:700 11px Arial,sans-serif;letter-spacing:2px;color:var(--rust)}
+h2.title{font-size:34px;font-weight:500;line-height:1.1;margin:8px 0 0}
+.heading p{max-width:420px;color:var(--muted);font-size:14px;margin:0}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.paper{background:var(--white);border:1px solid var(--line);padding:24px}
+.paper h3{font-size:19px;font-weight:500;margin:0 0 8px}
+.paper p{margin:0;color:#626d63}
+.focus{display:grid;grid-template-columns:35px 1fr;gap:10px;padding:11px 0;border-bottom:1px solid var(--line)}
+.focus:last-child{border:0}.focus b{font:700 11px Arial,sans-serif;color:var(--rust)}.focus strong{display:block;font-size:15px}.focus span{display:block;color:var(--muted);font-size:13px}
+.projects{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.project{background:var(--white);border:1px solid var(--line);padding:22px;min-height:220px;display:flex;flex-direction:column;transition:.2s}
+.project:hover{transform:translateY(-3px);border-color:var(--green)}
+.project .meta{font:700 10px Arial,sans-serif;letter-spacing:1.4px;text-transform:uppercase;color:var(--rust)}
+.project h3{font-size:21px;font-weight:500;line-height:1.2;margin:12px 0 8px}
+.project p{font-size:14px;color:#626d63;margin:0}
+.project small{font:11px/1.5 Arial,sans-serif;color:#81877e;margin-top:auto;padding-top:16px}
+.timeline{border-left:1px solid #b7c2b4;padding-left:24px;margin-left:7px;display:grid;gap:19px}
+.step{position:relative}.step:before{content:"";position:absolute;left:-30px;top:7px;width:10px;height:10px;background:var(--rust);border:3px solid var(--paper);border-radius:50%}
+.step strong{font-size:16px;font-weight:500}.step p{margin:3px 0;color:var(--muted);font-size:14px}
+.skills{display:flex;flex-wrap:wrap;gap:9px}.skills span{background:var(--green2);color:#31513e;padding:8px 12px;font:12px Arial,sans-serif}
+.note{background:#eee6d7;border-left:4px solid var(--rust);padding:15px 18px;color:#5f655d;font-size:13px}
+.contact{background:var(--green);color:#fffdf8;padding:28px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.contact h2{font-size:26px;font-weight:500;margin:0}.contact p{color:#d5e0d5;font-size:13px;margin:6px 0 0}
+footer{padding:23px 0;border-top:1px solid var(--line);color:var(--muted);font:11px Arial,sans-serif}
+.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+@media(max-width:720px){.hero,.about{grid-template-columns:1fr}.hero{padding:55px 0;gap:30px}.projects{grid-template-columns:1fr}.heading{display:block}.heading p{margin-top:10px}nav{gap:12px;font-size:11px}.profile{max-width:440px}h2.title{font-size:29px}}
+@media print{header{position:static}.project,.paper{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="topline"></div>
+<header><div class="wrap nav">
+ <a class="logo" href="#awal">ARDIANSYA / PORTFOLIO</a>
+ <nav><a href="#profil">Profil</a><a href="#karya">Karya</a><a href="#proses">Perjalanan</a><a href="#skill">Kompetensi</a></nav>
+</div></header>
+<main>
+<section class="wrap hero" id="awal">
+ <div><div class="eyebrow">Portofolio akademik · 2026</div>
+ <h1>Menghubungkan<br><em>ide & teknologi.</em></h1>
+ <p class="lead">Saya Muhammad Ardiansya Pratama, mahasiswa S1 Sistem Informasi Universitas Lampung. Halaman ini menjadi ruang dokumentasi untuk tugas, proyek, dan keterampilan yang saya kembangkan selama proses perkuliahan.</p>
+ <div class="actions"><a class="btn main" href="#karya">LIHAT KARYA ↓</a><a class="btn" href="#profil">TENTANG SAYA</a></div></div>
+ <aside class="profile"><div class="monogram">AP.</div><div class="cap">Mahasiswa</div><h2>Muhammad Ardiansya Pratama</h2><p>S1 Sistem Informasi<br>Universitas Lampung</p><hr><div class="detail">KELAS · SIF A</div><div class="detail">NPM · [ISI NPM]</div><div class="detail">ANGKATAN · 2026</div></aside>
+</section>
+
+<section class="wrap section" id="profil">
+ <div class="heading"><div><div class="number">01 — PROFIL</div><h2 class="title">Tentang saya</h2></div><p>Mengenal teknologi melalui praktik, pemecahan masalah, dan kerja akademik.</p></div>
+ <div class="about">
+  <article class="paper"><h3>Perkenalan</h3><p>Saya mempelajari bagaimana sistem informasi menghubungkan manusia, proses bisnis, data, dan teknologi. Dalam perkuliahan, saya berkesempatan mengerjakan latihan pemrograman, memahami organisasi komputer, menganalisis sistem, serta menyusun laporan dan presentasi.</p></article>
+  <article class="paper"><h3>Fokus pembelajaran</h3>
+   <div class="focus"><b>01</b><div><strong>Pemrograman</strong><span>Logika program dan pengembangan aplikasi sederhana.</span></div></div>
+   <div class="focus"><b>02</b><div><strong>Teknologi komputer</strong><span>Arsitektur CPU, operasi biner, dan logika digital.</span></div></div>
+   <div class="focus"><b>03</b><div><strong>Sistem informasi</strong><span>Analisis komponen sistem dan proses bisnis.</span></div></div>
+  </article>
+ </div>
+</section>
+
+<section class="wrap section" id="karya">
+ <div class="heading"><div><div class="number">02 — PILIHAN KARYA</div><h2 class="title">Proyek & dokumentasi</h2></div><p>Rangkuman tugas yang pernah dikerjakan atau dibahas selama proses pembelajaran. Bukti hasil akhir dapat ditambahkan pada setiap proyek.</p></div>
+ <div class="projects">
+  <article class="project"><div class="meta">01 / C++ · Proyek kelompok</div><h3>Catch the Stars</h3><p>Permainan berbasis terminal menggunakan C++ dan NCurses. Proyek kelompok TrioSugeh dengan pembagian pekerjaan pada antarmuka awal, timer, skor, dan tampilan Game Over.</p><small>Bukti pendukung: source code, screenshot program, dokumentasi kelompok, dan repositori jika tersedia.</small></article>
+  <article class="project"><div class="meta">02 / Arsitektur komputer</div><h3>Simulasi CPU 8-bit</h3><p>Latihan memahami register, ALU, operasi biner, dan alur pemrosesan data. Contoh kasus penjumlahan bilangan 13 dan 22 untuk menghasilkan 35.</p><small>Bukti pendukung: rangkaian Logisim Evolution dan hasil simulasi.</small></article>
+  <article class="project"><div class="meta">03 / Assembly</div><h3>Program penjumlahan</h3><p>Latihan instruksi Assembly untuk memasukkan nilai ke register, menjalankan operasi aritmetika, dan menampilkan hasil melalui simulator.</p><small>Bukti pendukung: kode program dan tangkapan layar simulator.</small></article>
+  <article class="project"><div class="meta">04 / Logika digital</div><h3>Aljabar Boolean</h3><p>Mengerjakan penyederhanaan ekspresi Boolean, penggunaan hukum aljabar, komplemen, serta analisis keluaran melalui tabel kebenaran.</p><small>Bukti pendukung: lembar penyelesaian, tabel kebenaran, atau rangkaian logika.</small></article>
+  <article class="project"><div class="meta">05 / Studi kasus sistem informasi</div><h3>TOMORO COFFEE – UNILA</h3><p>Analisis lima komponen sistem informasi dan tiga proses bisnis: pemesanan dan transaksi, pengelolaan stok, serta analisis penjualan. Kajian juga mencakup kondisi As-Is dan tingkatan DIKW.</p><small>Bukti pendukung: laporan kelompok, materi presentasi, diagram, wireframe, dan dokumentasi observasi yang diizinkan.</small></article>
+  <article class="project"><div class="meta">06 / Kajian artikel ilmiah</div><h3>Sistem Presensi Berbasis QR Code</h3><p>Tugas kajian dan presentasi artikel mengenai penggunaan QR Code untuk pencatatan kehadiran dan pengelolaan data presensi.</p><small>Bukti pendukung: file presentasi dan informasi artikel yang dikaji.</small></article>
+  <article class="project"><div class="meta">07 / Penulisan akademik</div><h3>Strategi Pembelajaran Berbasis AI</h3><p>Penyusunan laporan tentang strategi pembelajaran dengan dukungan kecerdasan buatan, termasuk penataan struktur dan pembahasan materi.</p><small>Bukti pendukung: dokumen laporan final.</small></article>
+  <article class="project"><div class="meta">08 / Organisasi komputer</div><h3>Latihan teknologi komputer</h3><p>Pembelajaran memori, perangkat input/output, format instruksi, control unit, endianness, adder, dan algoritma aritmetika biner.</p><small>Bukti pendukung: tugas, catatan, hasil praktikum, dan simulasi.</small></article>
+ </div>
+</section>
+
+<section class="wrap section" id="proses">
+ <div class="heading"><div><div class="number">03 — PROSES BELAJAR</div><h2 class="title">Dari konsep ke praktik</h2></div></div>
+ <div class="paper"><div class="timeline">
+  <div class="step"><strong>Memahami dasar pemrograman</strong><p>Melatih logika dan menyusun program sederhana melalui tugas pemrograman.</p></div>
+  <div class="step"><strong>Mengenal cara kerja komputer</strong><p>Mempelajari data biner, register, CPU, instruksi, dan gerbang logika.</p></div>
+  <div class="step"><strong>Menganalisis kebutuhan sistem</strong><p>Mengamati komponen teknologi dan proses bisnis pada studi kasus.</p></div>
+  <div class="step"><strong>Menyampaikan hasil kerja</strong><p>Mendokumentasikan proses melalui laporan, diagram, dan presentasi.</p></div>
+ </div></div>
+</section>
+
+<section class="wrap section" id="skill">
+ <div class="heading"><div><div class="number">04 — KOMPETENSI</div><h2 class="title">Hal yang sedang dikembangkan</h2></div><p>Daftar berikut merangkum bidang yang pernah dipelajari atau digunakan dalam tugas.</p></div>
+ <div class="paper"><div class="skills">
+  <span>C++ dasar</span><span>NCurses</span><span>Visual Studio Code</span><span>GitHub</span><span>Assembly dasar</span><span>Logisim Evolution</span><span>Aljabar Boolean</span><span>Organisasi Komputer</span><span>Analisis Sistem Informasi</span><span>Analisis Proses Bisnis</span><span>DIKW</span><span>Penulisan Laporan</span><span>Presentasi Akademik</span>
+ </div><p style="font-size:12px;color:var(--muted);margin:17px 0 0">Tingkat penguasaan dan bukti hasil kerja sebaiknya ditambahkan sesuai kemampuan serta hasil yang benar-benar dimiliki.</p></div>
+</section>
+
+<section class="wrap section"><div class="contact"><div><div class="number" style="color:var(--gold)">TERIMA KASIH TELAH BERKUNJUNG</div><h2>Terus belajar, terus bertumbuh.</h2><p>Muhammad Ardiansya Pratama · Sistem Informasi · Universitas Lampung</p></div><a class="btn" style="border-color:#d5ad62;color:#fff" href="#awal">KEMBALI ↑</a></div>
+ <p class="note" style="margin-top:18px">Catatan: portofolio ini merupakan dokumentasi tugas dan proyek akademik yang pernah dibahas. Lengkapi NPM, bukti asli, kontribusi pribadi, serta status penyelesaian sebelum dibagikan untuk penilaian.</p>
+</section>
+</main>
+<footer><div class="wrap foot"><span>© 2026 Muhammad Ardiansya Pratama</span><span>Portofolio Akademik · Universitas Lampung</span></div></footer>
+</body></html>
