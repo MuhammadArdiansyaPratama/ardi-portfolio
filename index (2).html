@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101d2b">
+<meta name="description" content="Portofolio akademik Muhammad Ardiansya Pratama, mahasiswa Sistem Informasi Universitas Lampung.">
+<title>Muhammad Ardiansya Pratama | Portofolio</title>
+<style>
+:root{--navy:#101d2b;--navy2:#172a3d;--blue:#6ea6c8;--paper:#f7f9fb;--white:#fff;--ink:#1d2b38;--muted:#627181;--line:#dce4ea;--gold:#d6b16e;--shadow:0 18px 50px rgba(16,29,43,.09)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;line-height:1.7}a{color:inherit}.container{width:min(1120px,90%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:rgba(16,29,43,.97);color:#fff;border-bottom:1px solid rgba(255,255,255,.1)}.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:24px}.logo{font-size:17px;font-weight:800;letter-spacing:.08em;color:#fff;text-decoration:none}.logo span{color:var(--gold)}nav{display:flex;gap:27px;align-items:center}nav a{text-decoration:none;color:#dce6ee;font-size:13px;font-weight:600}nav a:hover{color:var(--gold)}
+.hero{background:linear-gradient(120deg,var(--navy),#1a344b 72%,#254b62);color:white;position:relative;overflow:hidden}.hero:before{content:"";position:absolute;width:480px;height:480px;border:1px solid rgba(255,255,255,.12);border-radius:50%;right:-120px;top:-220px;box-shadow:0 0 0 55px rgba(255,255,255,.025),0 0 0 110px rgba(255,255,255,.02)}.hero-inner{position:relative;display:grid;grid-template-columns:1.35fr .65fr;gap:60px;align-items:center;padding:100px 0 96px}.kicker,.section-label{font-size:11px;text-transform:uppercase;letter-spacing:.2em;font-weight:850;color:var(--gold)}h1{font-size:clamp(40px,6vw,72px);line-height:1.08;letter-spacing:-.045em;margin:18px 0 22px;font-weight:750}h1 span{color:#9cc6df}.hero-copy{max-width:660px;color:#d5e0e8;font-size:16px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border-radius:6px;text-decoration:none;font-size:13px;font-weight:750}.btn.primary{background:var(--gold);color:var(--navy)}.btn.outline{border:1px solid rgba(255,255,255,.35);color:#fff}.profile-panel{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.17);border-radius:14px;padding:26px;box-shadow:0 20px 55px rgba(0,0,0,.14)}.initials{width:62px;height:62px;border-radius:12px;background:var(--gold);color:var(--navy);display:grid;place-items:center;font-size:22px;font-weight:850;margin-bottom:20px}.profile-panel .name{font-size:18px;font-weight:750;margin-bottom:4px}.profile-panel .study{font-size:13px;color:#c5d5df}.profile-rule{height:1px;background:rgba(255,255,255,.18);margin:20px 0}.meta{display:grid;grid-template-columns:1fr 1fr;gap:16px}.meta small{display:block;color:#aebfca;text-transform:uppercase;letter-spacing:.12em;font-size:10px;margin-bottom:3px}.meta strong{font-size:13px;color:#fff;font-weight:650}
+section{padding:82px 0}.section-top{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:32px}.section-label{color:#477a99}h2{font-size:clamp(29px,4vw,42px);line-height:1.2;letter-spacing:-.035em;margin:8px 0 0;color:var(--navy)}.section-intro{max-width:420px;color:var(--muted);font-size:14px;margin:0}.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:55px;align-items:start}.about-text p{margin:0 0 16px;color:#465665}.info-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.info{background:var(--white);border:1px solid var(--line);padding:17px 18px;border-radius:8px}.info small{display:block;color:var(--muted);font-size:10px;text-transform:uppercase;letter-spacing:.12em;font-weight:750;margin-bottom:5px}.info strong{font-size:14px;color:var(--navy);font-weight:750;overflow-wrap:anywhere}
+.projects-section{background:#eef3f6}.project-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:17px}.project{background:#fff;border:1px solid var(--line);border-radius:10px;padding:25px;display:flex;flex-direction:column;min-height:220px;box-shadow:0 6px 20px rgba(16,29,43,.035)}.project-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:13px}.project-no{font-size:12px;font-weight:850;letter-spacing:.12em;color:#477a99}.project-type{font-size:10px;color:#587184;background:#edf3f6;border-radius:20px;padding:5px 9px;font-weight:750}.project h3{font-size:19px;line-height:1.3;margin:0 0 9px;color:var(--navy)}.project p{font-size:13px;color:#5d6b78;margin:0 0 18px}.project .topics{margin-top:auto;color:#477a99;font-size:11px;font-weight:800;letter-spacing:.035em}
+.skills-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.skill{padding:22px;background:#fff;border:1px solid var(--line);border-radius:9px}.symbol{width:34px;height:34px;border-radius:8px;background:#eaf1f5;color:#315e78;display:grid;place-items:center;font-weight:850;margin-bottom:15px}.skill h3{font-size:16px;margin:0 0 7px;color:var(--navy)}.skill p{font-size:13px;color:var(--muted);margin:0}.education{background:var(--navy);color:#fff}.education h2{color:#fff}.edu-card{display:flex;gap:22px;align-items:flex-start;border-left:2px solid var(--gold);padding:4px 0 4px 23px;margin-top:30px}.edu-year{font-size:12px;color:var(--gold);font-weight:800;letter-spacing:.1em;white-space:nowrap}.edu-card h3{margin:0 0 5px;font-size:18px}.edu-card p{margin:0;color:#c4d0d9;font-size:13px}.contact{background:#eaf1f5}.contact-box{display:flex;justify-content:space-between;align-items:center;gap:30px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:30px 34px}.contact-box h2{font-size:29px}.contact-box p{margin:8px 0 0;color:var(--muted);font-size:13px}.contact-link{display:inline-flex;white-space:nowrap;background:var(--navy);color:#fff;padding:12px 18px;border-radius:6px;text-decoration:none;font-size:13px;font-weight:750}footer{background:var(--navy);color:#b9c7d1;padding:22px 0;font-size:11px}.footer-inner{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media(max-width:760px){nav{gap:13px}nav a{font-size:11px}.nav{height:auto;min-height:66px;flex-wrap:wrap;padding:13px 0}.hero-inner{grid-template-columns:1fr;gap:34px;padding:70px 0}.profile-panel{max-width:440px}section{padding:62px 0}.section-top{display:block}.section-intro{margin-top:13px}.about-grid{grid-template-columns:1fr;gap:25px}.project-grid{grid-template-columns:1fr}.skills-grid{grid-template-columns:1fr}.contact-box{display:block;padding:25px}.contact-link{margin-top:18px}}@media(max-width:430px){nav{width:100%;justify-content:space-between}.meta{gap:12px}.info-grid{gap:9px}.info{padding:14px}}
+</style>
+</head>
+<body>
+<header><div class="container nav"><a class="logo" href="#home">AP<span>.</span></a><nav aria-label="Navigasi utama"><a href="#profil">Profil</a><a href="#karya">Karya</a><a href="#kompetensi">Kompetensi</a><a href="#demo-game">Demo Game</a><a href="#pendidikan">Pendidikan</a></nav></div></header>
+<main>
+<section class="hero" id="home" style="padding:0"><div class="container hero-inner">
+<div><div class="kicker">Portofolio Akademik · 2026</div><h1>Muhammad<br><span>Ardiansya Pratama</span></h1><p class="hero-copy">Mahasiswa Program Studi Sistem Informasi Universitas Lampung. Portofolio ini memuat sejumlah tugas, latihan, dan proyek perkuliahan yang berkaitan dengan pemrograman, sistem komputer, serta analisis sistem informasi.</p><div class="hero-actions"><a class="btn primary" href="#karya">Lihat karya akademik</a><a class="btn outline" href="#profil">Profil singkat</a></div></div>
+<aside class="profile-panel"><div class="initials">AP</div><div class="name">Muhammad Ardiansya Pratama</div><div class="study">S1 Sistem Informasi · Universitas Lampung</div><div class="profile-rule"></div><div class="meta"><div><small>NPM</small><strong>2617052003</strong></div><div><small>Kelas</small><strong>SIF A</strong></div><div><small>Fakultas</small><strong>MIPA</strong></div><div><small>Angkatan</small><strong>2026</strong></div></div></aside>
+</div></section>
+<section id="profil"><div class="container"><div class="section-top"><div><div class="section-label">01 / Profil</div><h2>Tentang Saya</h2></div><p class="section-intro">Gambaran singkat mengenai latar belakang pendidikan dan bidang pembelajaran.</p></div>
+<div class="about-grid"><div class="about-text"><p>Saya merupakan mahasiswa Program Studi S1 Sistem Informasi, Fakultas Matematika dan Ilmu Pengetahuan Alam, Universitas Lampung. Selama perkuliahan, saya mempelajari dasar-dasar teknologi informasi, pemrograman, organisasi komputer, logika digital, serta analisis dan perancangan sistem informasi.</p><p>Melalui berbagai tugas dan proyek akademik, saya berupaya memahami materi perkuliahan sekaligus menerapkannya dalam penyelesaian masalah. Portofolio ini disusun sebagai dokumentasi kegiatan pembelajaran dan hasil pekerjaan yang telah dikerjakan selama masa studi.</p></div>
+<div class="info-grid"><div class="info"><small>Nama</small><strong>Muhammad Ardiansya Pratama</strong></div><div class="info"><small>NPM</small><strong>2617052003</strong></div><div class="info"><small>Program Studi</small><strong>S1 Sistem Informasi</strong></div><div class="info"><small>Kelas</small><strong>SIF A</strong></div><div class="info"><small>Fakultas</small><strong>Matematika dan Ilmu Pengetahuan Alam</strong></div><div class="info"><small>Universitas</small><strong>Universitas Lampung</strong></div></div></div></div></section>
+<section class="projects-section" id="karya"><div class="container"><div class="section-top"><div><div class="section-label">02 / Dokumentasi</div><h2>Karya Akademik</h2></div><p class="section-intro">Beberapa tugas dan proyek yang dikerjakan dalam kegiatan perkuliahan.</p></div><div class="project-grid">
+<article class="project"><div class="project-head"><span class="project-no">PROJECT 01</span><span class="project-type">Pemrograman</span></div><h3>Catch the Stars — Permainan Berbasis C++</h3><p>Proyek permainan berbasis terminal menggunakan C++ dan pustaka ncurses bersama tim TrioSugeh. Kontribusi pekerjaan meliputi tampilan awal, pengaturan waktu, pencatatan skor, dan tampilan akhir permainan.</p><div class="topics">C++ · ncurses · Pengembangan aplikasi</div></article>
+<article class="project"><div class="project-head"><span class="project-no">PROJECT 02</span><span class="project-type">Organisasi Komputer</span></div><h3>Simulasi Operasi CPU 8-bit</h3><p>Latihan memasukkan dua nilai ke dalam register, menjalankan operasi penjumlahan, dan menampilkan hasil melalui simulasi CPU 8-bit.</p><div class="topics">Register · Aritmetika biner · Simulasi</div></article>
+<article class="project"><div class="project-head"><span class="project-no">PROJECT 03</span><span class="project-type">Assembly</span></div><h3>Latihan Instruksi Assembly</h3><p>Penerapan instruksi dasar untuk memindahkan data, melakukan operasi aritmetika, dan menghasilkan keluaran menggunakan simulator assembler.</p><div class="topics">Assembly · Instruksi · Register</div></article>
+<article class="project"><div class="project-head"><span class="project-no">PROJECT 04</span><span class="project-type">Logika Digital</span></div><h3>Penerapan Aljabar Boolean</h3><p>Penyelesaian latihan mengenai hukum-hukum aljabar Boolean, operasi komplemen, penyederhanaan ekspresi logika, dan tabel kebenaran.</p><div class="topics">Boolean · Gerbang logika · Tabel kebenaran</div></article>
+<article class="project"><div class="project-head"><span class="project-no">PROJECT 05</span><span class="project-type">Analisis Sistem</span></div><h3>Analisis Sistem Informasi TOMORO COFFEE – UNILA</h3><p>Studi kasus mengenai komponen sistem informasi dan proses bisnis, mencakup pemesanan dan transaksi, pengelolaan persediaan, serta analisis penjualan.</p><div class="topics">Sistem informasi · Proses bisnis · DIKW</div></article>
+<article class="project"><div class="project-head"><span class="project-no">PROJECT 06</span><span class="project-type">Kajian Teknologi</span></div><h3>Sistem Presensi Berbasis QR Code</h3><p>Penyusunan materi artikel dan presentasi akademik mengenai penerapan QR Code dalam sistem presensi serta pemanfaatan teknologi untuk pencatatan kehadiran.</p><div class="topics">QR Code · Presensi · Kajian sistem</div></article>
+<article class="project"><div class="project-head"><span class="project-no">PROJECT 07</span><span class="project-type">Kecerdasan Buatan</span></div><h3>Strategi Pembelajaran Berbasis AI</h3><p>Penyusunan laporan mengenai pemanfaatan kecerdasan buatan sebagai teknologi pendukung kegiatan belajar dan pengembangan strategi pembelajaran.</p><div class="topics">Artificial Intelligence · Pembelajaran</div></article>
+<article class="project"><div class="project-head"><span class="project-no">PROJECT 08</span><span class="project-type">Sistem Komputer</span></div><h3>Materi Dasar Organisasi Komputer</h3><p>Rangkuman dan latihan mengenai memori, perangkat input-output, format instruksi, control unit, endianness, serta operasi aritmetika bilangan biner.</p><div class="topics">Memori · CPU · Sistem digital</div></article>
+</div></div></section>
+
+<section class="game-section" id="demo-game">
+  <div class="container">
+    <div class="section-top">
+      <div><div class="section-label">06 / Demo Interaktif</div><h2>Catch the Stars</h2></div>
+      <p class="section-intro">Versi demonstrasi berbasis web yang terinspirasi dari proyek permainan C++ Catch the Stars.</p>
+    </div>
+    <div class="game-layout">
+      <div class="game-copy">
+        <span class="game-tag">MINI GAME · 30 DETIK</span>
+        <h3>Tangkap bintang sebanyak mungkin.</h3>
+        <p>Gerakkan pemain ke kiri dan kanan untuk menangkap bintang yang jatuh. Hindari benda pengganggu. Permainan berlangsung selama 30 detik.</p>
+        <ul>
+          <li>Gunakan tombol panah atau A dan D pada keyboard.</li>
+          <li>Di ponsel, gunakan tombol kiri dan kanan.</li>
+          <li>Tekan Mulai untuk memulai permainan.</li>
+        </ul>
+        <p class="game-note">Catatan: ini adalah adaptasi demonstrasi untuk browser, bukan file executable C++/ncurses dari proyek kelompok.</p>
+      </div>
+      <div class="game-card">
+        <div class="game-stats">
+          <div><small>SKOR</small><strong id="starScore">0</strong></div>
+          <div><small>WAKTU</small><strong><span id="starTime">30</span><span class="unit">s</span></strong></div>
+          <div><small>TERBAIK</small><strong id="starBest">0</strong></div>
+        </div>
+        <div class="game-arena" id="starArena" aria-label="Area permainan Catch the Stars">
+          <div class="game-message" id="starMessage">
+            <strong>Siap bermain?</strong>
+            <span>Tangkap bintang yang jatuh!</span>
+          </div>
+          <div class="player" id="starPlayer" aria-label="Pemain">◆</div>
+        </div>
+        <div class="game-controls">
+          <button class="game-start" id="starStart" type="button">Mulai permainan</button>
+          <div class="move-buttons">
+            <button id="starLeft" type="button" aria-label="Gerak ke kiri">←</button>
+            <button id="starRight" type="button" aria-label="Gerak ke kanan">→</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<style>
+.game-section{background:#f7f9fb}
+.game-layout{display:grid;grid-template-columns:.8fr 1.2fr;gap:28px;align-items:start}
+.game-copy{padding:8px 4px}.game-tag{display:inline-block;color:#477a99;font-size:10px;letter-spacing:.16em;font-weight:850;margin-bottom:12px}
+.game-copy h3{font-size:25px;line-height:1.25;color:#101d2b;margin:0 0 12px}.game-copy p,.game-copy li{font-size:13px;color:#5d6b78}
+.game-copy ul{padding-left:19px}.game-note{padding:12px 14px;background:#eaf1f5;border-left:3px solid #d6b16e;border-radius:4px}
+.game-card{background:#101d2b;padding:17px;border-radius:13px;box-shadow:0 18px 45px rgba(16,29,43,.16)}
+.game-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:13px}
+.game-stats div{background:#1b3044;border:1px solid rgba(255,255,255,.08);padding:9px 12px;border-radius:7px}
+.game-stats small{display:block;color:#aebfca;font-size:9px;letter-spacing:.13em;font-weight:800}
+.game-stats strong{color:#fff;font-size:22px}.game-stats .unit{font-size:12px;color:#b9c7d1;margin-left:3px}
+.game-arena{height:300px;position:relative;overflow:hidden;border:1px solid #456078;border-radius:8px;background:radial-gradient(circle at 50% 15%,#28465d 0,#172b3e 52%,#101d2b 100%)}
+.game-arena:after{content:"";position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(#ffffff55 1px,transparent 1px);background-size:38px 38px;opacity:.25}
+.player{position:absolute;z-index:2;bottom:13px;left:calc(50% - 17px);width:34px;height:34px;border-radius:9px;background:#d6b16e;color:#101d2b;display:grid;place-items:center;font-size:19px;box-shadow:0 0 18px #d6b16e77;user-select:none}
+.falling-item{position:absolute;z-index:2;top:-25px;font-size:22px;line-height:1;user-select:none;pointer-events:none}
+.game-message{position:absolute;z-index:3;inset:0;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:5px;text-align:center;color:#fff;background:#101d2b88}
+.game-message strong{font-size:19px}.game-message span{font-size:12px;color:#d4e0e8}
+.game-controls{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:13px}
+.game-start,.move-buttons button{border:0;border-radius:6px;font:inherit;font-weight:800;cursor:pointer}
+.game-start{background:#d6b16e;color:#101d2b;padding:11px 17px;font-size:12px}
+.move-buttons{display:flex;gap:8px}.move-buttons button{width:43px;height:39px;background:#29465d;color:#fff;font-size:20px}
+.game-start:focus-visible,.move-buttons button:focus-visible{outline:3px solid #9cc6df;outline-offset:3px}
+@media(max-width:760px){.game-layout{grid-template-columns:1fr}.game-arena{height:270px}.game-copy h3{font-size:22px}}
+</style>
+<script>
+(() => {
+  const arena = document.getElementById('starArena');
+  if (!arena) return;
+  const player = document.getElementById('starPlayer');
+  const scoreEl = document.getElementById('starScore');
+  const timeEl = document.getElementById('starTime');
+  const bestEl = document.getElementById('starBest');
+  const message = document.getElementById('starMessage');
+  const startBtn = document.getElementById('starStart');
+  const leftBtn = document.getElementById('starLeft');
+  const rightBtn = document.getElementById('starRight');
+  let x = 50, score = 0, time = 30, running = false, last = 0, spawn = 0;
+  let objects = [], raf = 0, timer = 0;
+  let best = 0;
+  try { best = Number(localStorage.getItem('catchStarsBest') || 0); } catch(e) {}
+  bestEl.textContent = best;
+  const setX = value => {
+    x = Math.max(5, Math.min(95, value));
+    player.style.left = `calc(${x}% - 17px)`;
+  };
+  const move = dir => { if (running) setX(x + dir * 6); };
+  leftBtn.addEventListener('click', () => move(-1));
+  rightBtn.addEventListener('click', () => move(1));
+  document.addEventListener('keydown', e => {
+    if (!running) return;
+    if (['ArrowLeft','a','A'].includes(e.key)) { e.preventDefault(); move(-1); }
+    if (['ArrowRight','d','D'].includes(e.key)) { e.preventDefault(); move(1); }
+  });
+  let holdInterval;
+  const hold = (dir, btn) => {
+    btn.addEventListener('pointerdown', e => {
+      e.preventDefault(); move(dir);
+      holdInterval = setInterval(() => move(dir), 110);
+    });
+    ['pointerup','pointerleave','pointercancel'].forEach(ev => btn.addEventListener(ev, () => clearInterval(holdInterval)));
+  };
+  hold(-1,leftBtn); hold(1,rightBtn);
+  function clearObjects() {
+    objects.forEach(o => o.el.remove());
+    objects = [];
+  }
+  function finish() {
+    running = false; cancelAnimationFrame(raf); clearInterval(timer); clearObjects();
+    if (score > best) {
+      best = score; bestEl.textContent = best;
+      try { localStorage.setItem('catchStarsBest', String(best)); } catch(e) {}
+    }
+    message.style.display = 'flex';
+    message.innerHTML = `<strong>Waktu habis!</strong><span>Skor akhir: ${score}. Tekan main untuk mencoba lagi.</span>`;
+    startBtn.textContent = 'Main lagi';
+  }
+  function spawnItem() {
+    const good = Math.random() > .23;
+    const el = document.createElement('span');
+    el.className = 'falling-item';
+    el.textContent = good ? '★' : '●';
+    el.style.color = good ? '#f1cb78' : '#e58c79';
+    const left = 5 + Math.random() * 90;
+    el.style.left = left + '%';
+    arena.appendChild(el);
+    objects.push({el, x:left, y:-25, good, speed:1.7 + Math.random()*1.1});
+  }
+  function frame(now) {
+    if (!running) return;
+    const dt = Math.min(32, now - (last || now)); last = now; spawn += dt;
+    if (spawn > 620) { spawn = 0; spawnItem(); }
+    const arenaHeight = arena.clientHeight;
+    const playerY = arenaHeight - 30;
+    objects = objects.filter(o => {
+      o.y += o.speed * dt * .075;
+      o.el.style.top = o.y + 'px';
+      if (o.y > playerY - 8 && o.y < playerY + 28 && Math.abs(o.x - x) < 8) {
+        if (o.good) { score += 1; scoreEl.textContent = score; }
+        else { score = Math.max(0, score - 2); scoreEl.textContent = score; }
+        o.el.remove(); return false;
+      }
+      if (o.y > arenaHeight + 25) { o.el.remove(); return false; }
+      return true;
+    });
+    raf = requestAnimationFrame(frame);
+  }
+  startBtn.addEventListener('click', () => {
+    if (running) return;
+    clearObjects(); score = 0; time = 30; x = 50; last = 0; spawn = 0;
+    scoreEl.textContent = '0'; timeEl.textContent = '30'; setX(50);
+    message.style.display = 'none'; startBtn.textContent = 'Sedang bermain…';
+    running = true; raf = requestAnimationFrame(frame);
+    timer = setInterval(() => {
+      if (!running) return;
+      time -= 1; timeEl.textContent = time;
+      if (time <= 0) finish();
+    }, 1000);
+  });
+})();
+</script>
+
+<section id="kompetensi"><div class="container"><div class="section-top"><div><div class="section-label">03 / Pembelajaran</div><h2>Bidang yang Dipelajari</h2></div><p class="section-intro">Kompetensi dasar yang dikembangkan melalui materi dan praktik perkuliahan.</p></div><div class="skills-grid">
+<article class="skill"><div class="symbol">01</div><h3>Pemrograman Dasar</h3><p>Pemahaman dasar bahasa C++, struktur program, variabel, operasi, serta penyelesaian masalah secara terstruktur.</p></article>
+<article class="skill"><div class="symbol">02</div><h3>Organisasi Komputer</h3><p>Pemahaman mengenai CPU, register, memori, instruksi, sistem bilangan, dan operasi aritmetika digital.</p></article>
+<article class="skill"><div class="symbol">03</div><h3>Analisis Sistem Informasi</h3><p>Pemahaman komponen sistem informasi, alur proses bisnis, pengelolaan data, dan dokumentasi analisis.</p></article>
+</div></div></section>
+<section class="education" id="pendidikan"><div class="container"><div class="section-label" style="color:#d6b16e">04 / Pendidikan</div><h2>Riwayat Pendidikan</h2><div class="edu-card"><div class="edu-year">2026 — SEKARANG</div><div><h3>Universitas Lampung</h3><p>Program Studi S1 Sistem Informasi<br>Fakultas Matematika dan Ilmu Pengetahuan Alam · Kelas SIF A</p></div></div></div></section>
+<section class="contact" id="kontak"><div class="container"><div class="contact-box"><div><div class="section-label">05 / Kontak</div><h2>Terima kasih telah berkunjung.</h2><p>Portofolio ini akan diperbarui seiring bertambahnya pengalaman dan hasil pembelajaran.</p></div><a class="contact-link" href="https://github.com/MuhammadArdiansyaPratama" target="_blank" rel="noopener">Lihat Profil GitHub ↗</a></div></div></section>
+</main>
+<footer><div class="container footer-inner"><span>© 2026 Muhammad Ardiansya Pratama</span><span>Portofolio Akademik · Universitas Lampung</span></div></footer>
+</body></html>
